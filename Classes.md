@@ -1,5 +1,6 @@
-# Util
-## Static Methods
+# Classes
+## Util
+### Static Methods
 | Method |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | empty |  | `boolean` |  | * 값이 비어있는지 확인한다. |
