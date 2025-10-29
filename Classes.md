@@ -74,8 +74,8 @@
 |  | size | `number` | `require` | * `chunk`의 크기 (`size > 0`인 정수) |
 | get\<T, R> |  | `R` \| `null` |  | * `value`를 `mapper`로 변환 한 값을 반환한다. |
 |  | value | `T` | `require` | * 변환 할 `value` |
-|  | mapper | `(value: T) => R | null` | `require` | * 변환 시 사용할 `mapper` |
+|  | mapper | `(value: T) => R \| null` | `require` | * 변환 시 사용할 `mapper` |
 | getOrElse\<T, R> |  | `T` \| `R` \| `null` |  | * `value`를 `mapper`로 변환 한 값을 반환한다. |
 |  | value | `T` | `require` | * 변환 할 `value` |
 |  | def | `T` \| `R` \| `null` | `require` | * 변환 한 값이 `null`일 경우 기본값 |
-|  | mapper | `(value: T) => T | R | null` | `optional` | * 변환 시 사용할 `mapper` |
+|  | mapper | `(value: T) => T \| R \| null` | `optional` | * 변환 시 사용할 `mapper` |
