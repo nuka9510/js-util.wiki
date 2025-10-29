@@ -2,6 +2,7 @@
 
 ## [Classes](https://github.com/nuka9510/js-util/wiki/Classes)
 ### [Util](https://github.com/nuka9510/js-util/wiki/Classes#util)
+
 ***
 
 ## [Interfaces](https://github.com/nuka9510/js-util/wiki/[Classes](https://github.com/nuka9510/js-util/wiki/Interfaces))
