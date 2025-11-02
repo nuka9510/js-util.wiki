@@ -1,5 +1,7 @@
 # dateInterval
 
+- `addDate` 또는 `subDate` `method`의 계산을 위해 사용되는 정보
+
 | Property |  |  |  |
 | --- | --- | --- | --- |
 | year | `number` | `option` | * 년 |
