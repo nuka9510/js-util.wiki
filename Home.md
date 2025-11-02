@@ -96,7 +96,7 @@ console.debug(jsUtil.Util.empty(foo));
 
 ---
 
-### Example
+## Example
 
 ```
 ┌── js
