@@ -1,5 +1,5 @@
-# Interfaces
-## dateInterval
+# dateInterval
+
 | Property |  |  |  |
 | --- | --- | --- | --- |
 | year | `number` | `option` | * 년 |
