@@ -6,7 +6,7 @@
 
 ## Install
 
-```
+```shell
 npm i @nuka9510/js-util
 ```
 
