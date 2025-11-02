@@ -82,9 +82,7 @@ jsUtil.Util;
 ## [Classes](https://github.com/nuka9510/js-util/wiki/Classes)
 
 > ### [Util](https://github.com/nuka9510/js-util/wiki/Classes#util)
-
 > - 자주 사용하는 `method`들이 담겨있는 객체
-
 >> #### [Static Methods](https://github.com/nuka9510/js-util/wiki/Classes#static-methods)
 
 ---
