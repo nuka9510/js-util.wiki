@@ -80,10 +80,16 @@ console.debug(jsUtil.Util.empty(foo));
 ---
 
 ## [Classes](https://github.com/nuka9510/js-util/wiki/Classes)
-### [Util](https://github.com/nuka9510/js-util/wiki/Classes#util)
-#### [Static Methods](https://github.com/nuka9510/js-util/wiki/Classes#static-methods)
+
+> ### [Util](https://github.com/nuka9510/js-util/wiki/Classes#util)
+
+> - 자주 사용하는 `method`들이 담겨있는 객체
+
+>> #### [Static Methods](https://github.com/nuka9510/js-util/wiki/Classes#static-methods)
 
 ---
 
 ## [Interfaces](https://github.com/nuka9510/js-util/wiki/Interfaces)
-### [dateInterval](https://github.com/nuka9510/js-util/wiki/Interfaces#dateinterval)
+
+> ### [dateInterval](https://github.com/nuka9510/js-util/wiki/Interfaces#dateinterval)
+> - `addDate` 또는 `subDate` `method`에 계산을 위해 사용되는 정보
