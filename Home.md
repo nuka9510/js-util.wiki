@@ -82,7 +82,7 @@ console.debug(jsUtil.Util.empty(foo));
 ## [Interfaces](https://github.com/nuka9510/js-util/wiki/Interfaces)
 
 > ### [dateInterval](https://github.com/nuka9510/js-util/wiki/Interfaces#dateinterval)
-> - `addDate` 또는 `subDate` `method`에 계산을 위해 사용되는 정보
+> - `addDate` 또는 `subDate` `method`의 계산을 위해 사용되는 정보
 
 ---
 
