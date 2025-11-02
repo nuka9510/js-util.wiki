@@ -118,7 +118,8 @@ class Index {
   }
 
   init() {
-    document.querySelectorAll('[data-action="value-empty-check-click"]').forEach((...arg) => { arg[0].addEventListener('click', this.onValueEmptyCheckClick); });
+    document.querySelectorAll('[data-action="value-empty-check-click"]')
+            .forEach((...arg) => { arg[0].addEventListener('click', this.onValueEmptyCheckClick); });
   }
 
   onValueEmptyCheckClick(ev) {
