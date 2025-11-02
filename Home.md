@@ -52,7 +52,7 @@ npm i @nuka9510/js-util
 
 ### js
 
-```javascript
+```js
 const foo = "";
 
 console.debug(jsUtil.Util.empty(foo));
@@ -60,7 +60,7 @@ console.debug(jsUtil.Util.empty(foo));
 
 ### mjs
 
-```javascript
+```js
 import { Util } from "@nuka9510/js-util";
 
 const foo = "";
@@ -70,7 +70,7 @@ console.debug(Util.empty(foo));
 
 ### cjs
 
-```javascript
+```js
 const jsUtil = require('@nuka9510/js-util'),
 foo = "";
 
@@ -107,7 +107,7 @@ console.debug(jsUtil.Util.empty(foo));
 
 * js/index.mjs
 
-```javascript
+```js
 import { Util } from "@nuka9510/js-util";
 
 class Index {
