@@ -1,4 +1,5 @@
 # Util
+
 ## Static Methods
 
 | Method |  |  |  |  |
