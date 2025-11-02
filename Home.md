@@ -2,6 +2,7 @@
 
 ## [Classes](https://github.com/nuka9510/js-util/wiki/Classes)
 ### [Util](https://github.com/nuka9510/js-util/wiki/Classes#util)
+#### [Static Methods](https://github.com/nuka9510/js-util/wiki/Classes#static-methods)
 
 ***
 
