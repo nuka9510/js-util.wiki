@@ -1,5 +1,7 @@
 # Util
 
+- 자주 사용하는 `method`들이 담겨있는 객체
+
 ## Static Methods
 
 | Method |  |  |  |  |
