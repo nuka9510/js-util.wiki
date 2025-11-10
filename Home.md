@@ -1,6 +1,6 @@
 # @nuka9510/js-util - Wiki
 
-- nuka9510's javascript util
+* nuka9510's javascript util
 
 ---
 
@@ -50,19 +50,19 @@ npm i @nuka9510/js-util
 
 ## Usage
 
-- js
+* js
 
 ```js
 jsUtil.Util;
 ```
 
-- mjs
+* mjs
 
 ```js
 import { Util } from "@nuka9510/js-util";
 ```
 
-- cjs
+* cjs
 
 ```js
 const jsUtil = require('@nuka9510/js-util');
@@ -74,16 +74,16 @@ jsUtil.Util;
 
 ## [Interfaces](https://github.com/nuka9510/js-util/wiki/Interfaces)
 
-> ### [dateInterval](https://github.com/nuka9510/js-util/wiki/Interfaces#dateinterval)
-> - `addDate` 또는 `subDate` `method`의 계산을 위해 사용되는 정보
+* **[dateInterval](https://github.com/nuka9510/js-util/wiki/Interfaces#dateinterval)**
+  * `addDate` 또는 `subDate` `method`의 계산을 위해 사용되는 정보
 
 ---
 
 ## [Classes](https://github.com/nuka9510/js-util/wiki/Classes)
 
-> ### [Util](https://github.com/nuka9510/js-util/wiki/Classes#util)
-> - 자주 사용하는 `method`들이 담겨있는 객체
->> #### [Static Methods](https://github.com/nuka9510/js-util/wiki/Classes#static-methods)
+* **[Util](https://github.com/nuka9510/js-util/wiki/Classes#util)**
+  * 자주 사용하는 `method`들이 담겨있는 객체
+  * [Static Methods](https://github.com/nuka9510/js-util/wiki/Classes#static-methods)
 
 ---
 
